@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.5.0"
+  version: "2.5.1"
 
 package:
   name: jd
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/josephburnett/jd/archive/v${{ version }}.tar.gz
-  sha256: f4d141122ad91d1e7628e9cfee95ca183113e144872cce61f6d3d56449efa19b
+  sha256: 8b9a8309e126eecc4d24ae16d10fc0a5a0c01cde00505d15c009a4a54bfdcd68
 
 build:
   number: 0
